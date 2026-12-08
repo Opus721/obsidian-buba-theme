@@ -225,9 +225,6 @@ body {
   --prompt-border-color: #323336;
   --prompt-backdrop-filter: none;
   --modal-background: var(--lin-panel);
-  --buba-mermaid-view-surface: var(--lin-panel);
-  --buba-mermaid-frame: var(--lin-edge);
-  --buba-mermaid-frame-active: var(--lin-edge-strong);
   --mermaid-background: var(--lin-panel);
   --mermaid-text-color: var(--lin-text);
   --mermaid-muted-color: var(--lin-grey);
