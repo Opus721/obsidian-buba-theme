@@ -6,6 +6,7 @@ What changed in each release of the Buba theme, in plain words. The newest relea
 
 - Buba 1.7 database pickers show the current choice and keyboard focus with the plugin's own markers.
 - Scrollbar thumbs in Buba tables and boards are easier to see against the dark panel.
+- Mermaid diagrams use the Buba palette in dark mode.
 
 ## 1.1.3
 
