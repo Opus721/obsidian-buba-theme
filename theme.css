@@ -538,7 +538,8 @@ body.theme-dark.is-phone .menu-item:not(.is-label) {
   color: var(--lin-text);
 }
 
-.theme-dark .suggestion-item.is-selected {
+/* Buba's database chooser marks its current row with a square or a keyboard outline. */
+.theme-dark .suggestion-item.is-selected:where(:not(.buba-base-choice)) {
   background-color: var(--lin-menu-hover);
   color: var(--lin-white);
 }
@@ -959,6 +960,12 @@ body.theme-dark {
 /* Toolbar above a base: grey labels that turn white under the pointer. */
 .theme-dark .bases-toolbar-item {
   color: var(--lin-grey);
+}
+
+/* Buba's tables and boards keep their bars beside the fading content. Keep the thumbs visible on the dark panel. */
+.theme-dark .buba-base > :is(.buba-base-table-scroll, .buba-base-board-scroll, .buba-base-scroll-y) {
+  --scrollbar-thumb-bg: var(--lin-quiet);
+  --scrollbar-active-thumb-bg: var(--lin-grey);
 }
 
 @media (hover: hover) {
