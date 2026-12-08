@@ -225,6 +225,17 @@ body {
   --prompt-border-color: #323336;
   --prompt-backdrop-filter: none;
   --modal-background: var(--lin-panel);
+  --buba-mermaid-view-surface: var(--lin-panel);
+  --buba-mermaid-frame: var(--lin-edge);
+  --buba-mermaid-frame-active: var(--lin-edge-strong);
+  --mermaid-background: var(--lin-panel);
+  --mermaid-text-color: var(--lin-text);
+  --mermaid-muted-color: var(--lin-grey);
+  --mermaid-line-color: var(--lin-grey);
+  --mermaid-surface: var(--lin-card);
+  --mermaid-surface-alt: var(--lin-control);
+  --mermaid-border-color: var(--color-base-60);
+  --mermaid-accent: var(--text-accent);
   --modal-border-color: var(--lin-edge);
   --modal-radius: 12px;
   --shadow-s: 0 4px 16px rgba(0, 0, 0, 0.45);
@@ -411,6 +422,11 @@ body {
 .theme-dark .HyperMD-header-3 {
   font-size: 16px;
   font-weight: 600;
+}
+
+/* Mermaid 1.13 uses an SVG filter in dark mode. Pele in 1.15 uses the palette variables above. */
+.theme-dark .mermaid > svg:not(.pele) {
+  filter: invert(100%) hue-rotate(180deg) saturate(0.8) brightness(1.04);
 }
 
 .theme-dark .markdown-rendered code,
